@@ -286,11 +286,12 @@
     }
   });
 
-  // 9. Contact form handling (client-side validation + mailto fallback)
+  // 9. Contact form handling (validation + FormSubmit direct email delivery)
   const contactForm = $("#contact-form");
+  const contactSubmit = $("#contact-submit");
   const formStatus = $("#form-status");
 
-  contactForm?.addEventListener("submit", (event) => {
+  contactForm?.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (!formStatus) return;
 
@@ -307,17 +308,51 @@
       return;
     }
 
-    formStatus.classList.remove("is-error");
-    formStatus.textContent = "Opening your email client with the drafted message…";
-
     const recipientEmail = $("[data-email]")?.dataset.email || "traobhushan@gmail.com";
-    const mailtoHref =
-      `mailto:${recipientEmail}` +
-      `?subject=${encodeURIComponent(`[Portfolio] ${subject}`)}` +
-      `&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
+    const originalBtnHtml = contactSubmit?.innerHTML || "";
 
-    window.location.href = mailtoHref;
-    showToast("Message drafted in your email client");
-    contactForm.reset();
+    formStatus.classList.remove("is-error");
+    formStatus.textContent = "Sending your message…";
+    if (contactSubmit) {
+      contactSubmit.disabled = true;
+      contactSubmit.textContent = "Sending…";
+    }
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipientEmail)}`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          subject,
+          _subject: `[Portfolio] ${subject}`,
+          message
+        })
+      });
+
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || (data.success !== "true" && data.success !== true)) {
+        throw new Error(data.message || "Submission failed");
+      }
+
+      formStatus.classList.remove("is-error");
+      formStatus.textContent = "Message sent! Thank you — Bhushan will get back to you soon.";
+      showToast("Message sent successfully");
+      contactForm.reset();
+    } catch (err) {
+      formStatus.classList.add("is-error");
+      const detail = err?.message ? ` (${err.message})` : "";
+      formStatus.textContent = `Could not send automatically${detail}. Please email ${recipientEmail} or message on WhatsApp.`;
+      showToast("Direct delivery failed — use email or WhatsApp");
+    } finally {
+      if (contactSubmit) {
+        contactSubmit.disabled = false;
+        contactSubmit.innerHTML = originalBtnHtml;
+      }
+    }
   });
 })();
