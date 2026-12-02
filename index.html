@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhushan T Rao — Software Developer &amp; MCA Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Bhushan T Rao, MCA student at NMAM Institute of Technology and Web Development Intern at Saara IT Solutions. Full-stack web, UI design, mobile apps, and AI/Vision." />
+  <meta name="theme-color" content="#09090b" />
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Ambient Background Grid & Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--mid" aria-hidden="true"></div>
+
+  <!-- Skip to Content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-bracket">&lt;</span>bhushan<span class="brand-accent">.dev</span><span
+          class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certificates" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="resume/bhushan_trao.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="12" y1="18" x2="12" y2="12" />
+            <polyline points="9 15 12 18 15 15" />
+          </svg>
+          Resume PDF
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#certificates" class="mobile-link">Certifications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="resume/bhushan_trao.pdf" download="Bhushan_T_Rao_Resume.pdf" class="btn btn-primary mobile-resume">
+          Download Resume (PDF)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MCA Candidate (2025–2027) · NMAMIT, Nitte</span>
+          </div>
+
+          <p class="hero-greeting mono">Hi, my name is</p>
+          <h1 id="hero-title" class="hero-title">
+            Bhushan T Rao<span class="accent">.</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            Full-Stack Web Developer, UI Designer &amp; MCA Student.
+          </h2>
+          <p class="hero-description">
+            Motivated MCA student with hands-on experience across frontend and backend development,
+            Python, PHP, Django, Java/Spring Boot, MySQL, and Figma UI design—building responsive
+            web applications, mobile apps, and computer vision solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="resume/bhushan_trao.pdf" download="Bhushan_T_Rao_Resume.pdf" class="btn btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume (PDF)
+            </a>
+            <a href="resume/bhushan_trao.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Preview PDF</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Bhushantrao" target="_blank" rel="noopener noreferrer" class="social-chip"
+              aria-label="GitHub profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.07.78 2.15 0 1.56-.01 2.81-.01 3.19 0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              github.com/Bhushantrao
+            </a>
+            <a href="https://www.linkedin.com/in/traobhushan/" target="_blank" rel="noopener noreferrer"
+              class="social-chip" aria-label="LinkedIn profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              linkedin.com/in/traobhushan
+            </a>
+            <button type="button" class="social-chip" id="copy-email-hero" data-email="traobhushan@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              traobhushan@gmail.com
+            </button>
+          </div>
+        </div>
+
+        <!-- Profile Portrait + Developer Terminal Card -->
+        <aside class="hero-aside reveal" aria-label="Developer profile summary">
+          <div class="hero-profile-card card">
+            <div class="hero-avatar-wrap">
+              <img
+                class="hero-avatar"
+                src="profile/WhatsApp%20Image%202026-12-01%20at%208.03.25%20PM.jpeg"
+                alt="Bhushan T Rao profile portrait"
+              />
+            </div>
+            <div class="hero-profile-meta">
+              <h3 class="hero-profile-name">Bhushan T Rao</h3>
+              <p class="hero-profile-role">MCA Student · Full-Stack &amp; UI Designer</p>
+              <span class="hero-profile-loc mono">NMAMIT, Nitte · Karnataka</span>
+            </div>
+          </div>
+
+          <div class="hero-terminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <span class="terminal-title mono">profile.json</span>
+            </div>
+            <pre class="terminal-code mono"><code><span class="tk-brace">{</span>
+  <span class="tk-key">"name"</span>: <span class="tk-str">"Bhushan T Rao"</span>,
+  <span class="tk-key">"role"</span>: <span class="tk-str">"MCA Student &amp; Web Dev Intern"</span>,
+  <span class="tk-key">"company"</span>: <span class="tk-str">"Saara IT Solutions"</span>,
+  <span class="tk-key">"education"</span>: <span class="tk-str">"MCA @ NMAMIT (2025–2027)"</span>,
+  <span class="tk-key">"focus"</span>: <span class="tk-bracket">[</span>
+    <span class="tk-str">"Full-Stack Web (Python / PHP / Java)"</span>,
+    <span class="tk-str">"UI Design (Figma &amp; Balsamiq)"</span>,
+    <span class="tk-str">"Mobile &amp; Computer Vision"</span>
+  <span class="tk-bracket">]</span>,
+  <span class="tk-key">"languages"</span>: <span class="tk-bracket">[</span><span class="tk-str">"English"</span>, <span class="tk-str">"Kannada"</span>, <span class="tk-str">"Hindi"</span><span class="tk-bracket">]</span>,
+  <span class="tk-key">"openToOpportunities"</span>: <span class="tk-bool">true</span>
+<span class="tk-brace">}</span></code></pre>
+            <div class="terminal-footer mono">
+              <span class="prompt-sign">$</span> git status <span class="muted">→ 12 public repos · ready to ship</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow mono">01. About Me</span>
+          <h2 id="about-heading" class="section-title">Turning requirements into clean, responsive web &amp; AI systems
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I am <strong>Bhushan T Rao</strong>, a Master of Computer Applications (MCA) student at
+              <strong>NMAM Institute of Technology, Nitte</strong> (CGPA 8.56/10) and a
+              <strong>Web Development Intern at Saara IT Solutions</strong>.
+            </p>
+            <p>
+              I enjoy working across the full SDLC—from wireframing user flows in <strong>Figma</strong> and
+              <strong>Balsamiq</strong> to implementing responsive frontends, relational schemas in
+              <strong>MySQL</strong>, and backends in <strong>Python/Django</strong>, <strong>PHP</strong>,
+              <strong>Java/Spring Boot</strong>, and <strong>ASP.NET</strong>.
+            </p>
+            <p>
+              Outside coursework, I serve as <strong>Treasurer for the MCA Department</strong>, participated in the
+              <strong>National Integration Camp (NIC), NSS at Nitte</strong>, and co-authored deep learning research
+              on CNN-based weed species classification.
+            </p>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card card">
+              <span class="stat-value mono">8.56</span>
+              <span class="stat-label">MCA CGPA (NMAMIT)</span>
+            </div>
+            <div class="stat-card card">
+              <span class="stat-value mono">9.02</span>
+              <span class="stat-label">BCA CGPA (Dr. NSAM FGC)</span>
+            </div>
+            <div class="stat-card card">
+              <span class="stat-value mono">12</span>
+              <span class="stat-label">Public GitHub Repositories</span>
+            </div>
+            <div class="stat-card card">
+              <span class="stat-value mono">11</span>
+              <span class="stat-label">Verified Certificates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow mono">02. Skills &amp; Tech Stack</span>
+          <h2 id="skills-heading" class="section-title">Engineering, UI design &amp; data technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group card reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon mono">&lt;/&gt;</span>
+              <h3>Frontend &amp; Web</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">HTML5 &amp; CSS3</li>
+              <li class="tag">JavaScript / TypeScript</li>
+              <li class="tag">Bootstrap</li>
+              <li class="tag">Responsive Web Design</li>
+              <li class="tag">React.js</li>
+              <li class="tag">Angular 17</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon mono">API</span>
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Python &amp; Django</li>
+              <li class="tag">PHP</li>
+              <li class="tag">Java &amp; Spring Boot</li>
+              <li class="tag">ASP.NET</li>
+              <li class="tag">Node.js &amp; GraphQL</li>
+              <li class="tag">SQL, MySQL &amp; MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon mono">UI</span>
+              <h3>UI Design &amp; Mobile</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Figma &amp; Balsamiq</li>
+              <li class="tag">Wireframing &amp; Prototyping</li>
+              <li class="tag">User Flows &amp; Typography</li>
+              <li class="tag">Kotlin (Jetpack Compose)</li>
+              <li class="tag">Flutter &amp; Dart</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon mono">AI</span>
+              <h3>AI, Tools &amp; Collaboration</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">PyTorch &amp; OpenCV</li>
+              <li class="tag">Vision Transformers &amp; ELA</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">Google Workspace &amp; MS Office</li>
+              <li class="tag">Cross-functional Collaboration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-eyebrow mono">03. Projects Showcase</span>
+            <h2 id="projects-heading" class="section-title">Featured builds &amp; GitHub repositories</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">
+              Full-Stack
+            </button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">
+              AI &amp; Vision
+            </button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+              Mobile
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: image-tampering-detection- -->
+          <article class="project-card card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge mono">AI &amp; Vision</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/image-tampering-detection-" target="_blank"
+                  rel="noopener noreferrer" aria-label="Image Tampering Detection source on GitHub" title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Image Tampering Detection (ELA &amp; ViT)</h3>
+            <p class="project-desc">
+              Responsive Django web platform detecting image manipulation using Error Level Analysis
+              and Vision Transformers, displaying confidence scores and Explainable AI (Grad-CAM) overlays.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>Python</li>
+              <li>Django</li>
+              <li>PyTorch</li>
+              <li>OpenCV</li>
+              <li>Bootstrap</li>
+            </ul>
+
+            <button type="button" class="project-details-btn"
+              data-modal-title="Image Tampering Detection using ELA and Vision Transformer (ViT)"
+              data-modal-type="AI &amp; Web Forensics · Python / Django / PyTorch"
+              data-modal-summary="Designed and built a responsive web interface covering the complete user flow—image upload, prediction, confidence scores, and Explainable AI overlays—backed by a ViT + Error Level Analysis detection pipeline."
+              data-modal-highlights="Built responsive HTML, CSS, and Bootstrap interface covering image upload through result display|Presented model predictions clearly using Explainable AI overlays highlighting suspicious regions|Tested upload-to-result flow end to end and fixed defects in input handling and rendering|Engineered underlying detection system using Vision Transformer (ViT), ELA, PyTorch, and OpenCV"
+              data-modal-repo="https://github.com/Bhushantrao/image-tampering-detection-" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+
+          <!-- Project 2: hospital_management_system -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-badge mono">Full-Stack · Healthcare</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/hospital_management_system" target="_blank"
+                  rel="noopener noreferrer" aria-label="Hospital Management System source on GitHub"
+                  title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Hospital Management System</h3>
+            <p class="project-desc">
+              Healthcare web platform with patient, doctor, and admin modules, relational MySQL schemas,
+              and an integrated chatbot that automates appointment scheduling and reduces manual work.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Bootstrap</li>
+              <li>JavaScript</li>
+              <li>Chatbot</li>
+            </ul>
+
+            <button type="button" class="project-details-btn" data-modal-title="Hospital Management System"
+              data-modal-type="Full-Stack Healthcare Platform · PHP &amp; MySQL"
+              data-modal-summary="Built a centralized healthcare web platform with screens for patient records, registration, doctor schedules, admin management, and automated chatbot-assisted appointment booking."
+              data-modal-highlights="Built dedicated screens for patient records, registration, doctor logins, and appointment management|Integrated a chatbot into the interface to automate appointment scheduling and reduce manual work|Designed relational database schemas and SQL queries for accurate, secure data handling|Tested core user workflows (registration, booking, record updates) and documented the system"
+              data-modal-repo="https://github.com/Bhushantrao/hospital_management_system" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+
+          <!-- Project 3: radionitte -->
+          <article class="project-card card reveal" data-category="mobile">
+            <div class="project-top">
+              <span class="project-badge mono">Mobile · Android</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/radionitte" target="_blank" rel="noopener noreferrer"
+                  aria-label="Nitte Radio source on GitHub" title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Nitte Radio — Campus Radio &amp; Podcast App</h3>
+            <p class="project-desc">
+              Official campus radio and student podcast Android app for NMAMIT (Nitte) students with
+              background foreground-service playback, persistent mini-player, and Material 3 UI.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Media3 ExoPlayer</li>
+              <li>Hilt</li>
+              <li>Room</li>
+            </ul>
+
+            <button type="button" class="project-details-btn"
+              data-modal-title="Nitte Radio — Campus Radio &amp; Podcast App"
+              data-modal-type="Android Mobile App · Kotlin &amp; Jetpack Compose"
+              data-modal-summary="Built for NMAMIT (Nitte) students using Jetpack Compose, Media3 ExoPlayer + MediaSessionService, Hilt, Room Database, and DataStore Preferences matching a Figma design system."
+              data-modal-highlights="Foreground MediaSessionService for uninterrupted background campus radio &amp; podcast streaming|Activity-scoped persistent mini-player docked above bottom navigation|Expandable full player sheet with live broadcast indicator, scrubber, and ±15s skip controls"
+              data-modal-repo="https://github.com/Bhushantrao/radionitte" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+
+          <!-- Project 4: Stressreliefwebapp -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-badge mono">Full-Stack</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/Stressreliefwebapp" target="_blank" rel="noopener noreferrer"
+                  aria-label="StressLess source on GitHub" title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">StressLess — Mental Wellness Platform</h3>
+            <p class="project-desc">
+              Full-stack stress relief and wellness application featuring guided breathing,
+              meditation, ambient sounds, daily mood analytics, private journaling, and JWT auth.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>Java 17</li>
+              <li>Spring Boot 3</li>
+              <li>Angular 17</li>
+              <li>MySQL 8</li>
+              <li>JWT</li>
+            </ul>
+
+            <button type="button" class="project-details-btn"
+              data-modal-title="StressLess — Stress Relief &amp; Mental Wellness Platform"
+              data-modal-type="Full-Stack Application · Spring Boot &amp; Angular"
+              data-modal-summary="Built with Angular 17 + Bootstrap 5 on the frontend and Java 17 + Spring Boot 3.3.5 + Spring Security + Spring Data JPA + MySQL 8 on the backend."
+              data-modal-highlights="Role-based registration &amp; login secured with JWT and BCrypt|Guided breathing, meditation sessions, ambient audio, and stress self-assessment|Mood analytics, private journal entries, wellness streaks, and admin management dashboard"
+              data-modal-repo="https://github.com/Bhushantrao/Stressreliefwebapp" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+
+          <!-- Project 5: expense-tracker-flutter-app -->
+          <article class="project-card card reveal" data-category="mobile">
+            <div class="project-top">
+              <span class="project-badge mono">Mobile · Flutter</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/expense-tracker-flutter-app" target="_blank"
+                  rel="noopener noreferrer" aria-label="Expense Tracker Flutter source on GitHub" title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Expense Tracker &amp; Manager (Flutter)</h3>
+            <p class="project-desc">
+              Offline-first personal finance application with Material 3 aesthetics, dark mode,
+              monthly category budget alerts, and interactive spending charts via fl_chart.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>Provider</li>
+              <li>Hive</li>
+              <li>fl_chart</li>
+            </ul>
+
+            <button type="button" class="project-details-btn"
+              data-modal-title="Expense Tracker &amp; Manager — Offline-First Flutter App"
+              data-modal-type="Cross-Platform Mobile App · Flutter &amp; Hive"
+              data-modal-summary="Personal finance tracker architected with Provider state management and Hive local persistence for fast offline usage with Material 3 dark mode."
+              data-modal-highlights="Interactive balance, income, and expense overview dashboard|Category-wise monthly budget limits with over-budget alert badges|Visual spending breakdowns and trend charts powered by fl_chart"
+              data-modal-repo="https://github.com/Bhushantrao/expense-tracker-flutter-app" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+
+          <!-- Project 6: Student_task_manager -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-badge mono">Full-Stack</span>
+              <div class="project-links">
+                <a href="https://github.com/Bhushantrao/Student_task_manager" target="_blank" rel="noopener noreferrer"
+                  aria-label="StudyFlow source on GitHub" title="Source Code">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">StudyFlow — Student Task Manager</h3>
+            <p class="project-desc">
+              MCA Semester 3 full-stack web project built with React, Node.js, Express, and GraphQL
+              featuring live progress metrics, priority deadlines, and task CRUD modals.
+            </p>
+
+            <ul class="project-tech mono">
+              <li>React.js</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>GraphQL</li>
+            </ul>
+
+            <button type="button" class="project-details-btn" data-modal-title="StudyFlow — Student Task Manager"
+              data-modal-type="Full-Stack GraphQL App · React &amp; Node.js"
+              data-modal-summary="Full-Stack Web Development (FSWD) MCA Semester 3 project connecting a React frontend to a Node.js + Express + GraphQL backend using the Fetch API."
+              data-modal-highlights="Real-time statistics cards for Total, Pending, Completed, and High-Priority deadlines|Reusable modal workflows for creating, editing, and confirming deletion of tasks|Clean GraphQL query &amp; mutation layer for predictable state updates"
+              data-modal-repo="https://github.com/Bhushantrao/Student_task_manager" data-modal-demo="">
+              Read case study →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & EXPERIENCE ==================== -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow mono">04. Experience, Education &amp; Leadership</span>
+          <h2 id="experience-heading" class="section-title">Industry internship, academics &amp; leadership</h2>
+        </div>
+
+        <div class="timeline-columns">
+          <!-- Experience & Leadership Column -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">
+              <span class="mono accent">//</span> Experience &amp; Research
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline-item card">
+                <div class="timeline-meta mono">Jun 2024 – Jul 2024 · Internship</div>
+                <h4>Web Development Intern</h4>
+                <p class="timeline-org">Saara IT Solutions Pvt. Ltd. · Lodge Hub Application (ASP.NET MVC)</p>
+                <ul class="timeline-bullets">
+                  <li>Completed a 5-week project internship building the <strong>Lodge Hub Application</strong> using
+                    ASP.NET MVC (Ref: OL/019/2024-25).</li>
+                  <li>Developed and maintained web application modules, checking interfaces and features against
+                    requirements before release.</li>
+                  <li>Worked with the development team to turn project requirements into working screens across the full
+                    SDLC.</li>
+                  <li>Tested and debugged application workflows, database integration, and maintained technical
+                    documentation.</li>
+                </ul>
+                <div class="timeline-actions">
+                  <button type="button" class="cert-btn"
+                    data-cert-title="Certificate of Internship — Lodge Hub Application (ASP.NET MVC)"
+                    data-cert-issuer="Saara IT Solutions Pvt. Ltd., Karkala"
+                    data-cert-date="01 Jun 2024 – 08 Jul 2024 · Ref: OL/019/2024-25"
+                    data-cert-summary="Successfully completed a 5-week project internship developing the 'Lodge Hub Application' using ASP.NET MVC."
+                    data-cert-skills="ASP.NET MVC, Web Application Modules, SDLC, Database Integration, Testing &amp; Documentation"
+                    data-cert-image="certificates/certificate%20internship.png"
+                    data-cert-url="certificates/certificate%20internship.png"
+                    data-cert-action-label="Open Full Certificate ↗">
+                    View internship certificate →
+                  </button>
+                </div>
+              </article>
+
+              <article class="timeline-item card">
+                <div class="timeline-meta mono">Sep 2026 · IEEE ICSIT 2026 (Paper ID: 3295)</div>
+                <h4>IEEE Research Paper Presenter &amp; Co-Author</h4>
+                <p class="timeline-org">2nd International Conference on Sustainability, Innovation &amp; Technology
+                  (ICSIT 2026)</p>
+                <ul class="timeline-bullets">
+                  <li>Presented <em>"Weed Species Classification Using Convolutional Neural Networks: A Comprehensive
+                      Approach"</em> at Symbiosis Institute of Technology, Nagpur (Sep 26–27, 2026; IEEE Conference
+                    Record No: 70359).</li>
+                  <li>Co-authored with Pallavi Shetty, Rajesh B S, Devika V Udupa, and Dattatreya L Gokhale.</li>
+                </ul>
+                <div class="timeline-actions">
+                  <button type="button" class="cert-btn"
+                    data-cert-title="IEEE ICSIT 2026 — Author &amp; Presenter Certificate"
+                    data-cert-issuer="Symbiosis Institute of Technology, Nagpur · IEEE Maharashtra Section"
+                    data-cert-date="26 – 27 Sep 2026 · Record No: 70359 · Paper ID: 3295"
+                    data-cert-summary="Certificate of Recognition for presenting and co-authoring 'Weed Species Classification Using Convolutional Neural Networks: A Comprehensive Approach' at the 2nd International Conference on Sustainability, Innovation &amp; Technology (ICSIT 2026)."
+                    data-cert-skills="Convolutional Neural Networks (CNN), Deep Learning, Computer Vision, IEEE Research Presentation"
+                    data-cert-image="activities/research%20paper/research%20paper.png"
+                    data-cert-url="activities/research%20paper/research%20paper.png"
+                    data-cert-action-label="Open Full Certificate ↗">
+                    View IEEE certificate →
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">
+              <span class="mono accent">//</span> Education
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline-item card">
+                <div class="timeline-meta mono">2025 – 2027 · CGPA: 8.56 / 10</div>
+                <h4>Master of Computer Applications (MCA)</h4>
+                <p class="timeline-org">NMAM Institute of Technology, Nitte</p>
+                <ul class="timeline-bullets">
+                  <li>Pursuing postgraduate studies in full-stack web development, relational databases, software
+                    engineering, and applied machine learning.</li>
+                  <li>Built campus and research applications including Nitte Radio and ELA + Vision Transformer
+                    tampering detection.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item card">
+                <div class="timeline-meta mono">2022 – 2025 · CGPA: 9.02 / 10</div>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p class="timeline-org">Dr. NSAM First Grade College</p>
+                <ul class="timeline-bullets">
+                  <li>Graduated with a 9.02 / 10 CGPA, establishing strong foundations in Python, Java, PHP, SQL, and
+                    web technologies.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership & Campus Activities Gallery -->
+        <div class="activities-block reveal">
+          <div class="activities-header">
+            <h3 class="timeline-heading">
+              <span class="mono accent">//</span> Leadership, Semaphore &amp; NSS Activities
+            </h3>
+            <p class="activities-subtitle">Click any photo to view full size</p>
+          </div>
+
+          <div class="activities-grid">
+            <!-- 1. Treasurer, MCA Department -->
+            <article class="activity-card card">
+              <div class="activity-head">
+                <span class="project-badge mono">Leadership · Aug 2026</span>
+                <h4>Treasurer, MCA Department</h4>
+                <p>Inducted during the Inauguration of Branch Associations &amp; Student Activities (14 Aug 2026) at
+                  NMAMIT; managing departmental finances, budgeting, and event funds.</p>
+              </div>
+              <div class="activity-photos">
+                <button type="button" class="activity-photo-btn" aria-label="View Treasurer induction stage photo"
+                  data-cert-title="Treasurer, MCA Department — Induction Ceremony"
+                  data-cert-issuer="NMAM Institute of Technology, Nitte" data-cert-date="14 Aug 2026"
+                  data-cert-summary="Recognized on stage with faculty dignitaries during the Inauguration of Branch Associations &amp; Student Activities as Treasurer of the MCA Department."
+                  data-cert-image="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM%20(1).jpeg"
+                  data-cert-url="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM%20(1).jpeg"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM%20(1).jpeg"
+                    alt="Bhushan T Rao on stage as MCA Department Treasurer" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn"
+                  aria-label="View Branch Associations office bearers group photo"
+                  data-cert-title="Branch Associations &amp; Student Activities Office Bearers"
+                  data-cert-issuer="NMAM Institute of Technology, Nitte" data-cert-date="14 Aug 2026"
+                  data-cert-summary="MCA Department office bearers and faculty during the Inauguration of Branch Associations &amp; Student Activities."
+                  data-cert-image="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM.jpeg"
+                  data-cert-url="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM.jpeg"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/treasurer/WhatsApp%20Image%202026-12-01%20at%208.02.53%20PM.jpeg"
+                    alt="NMAMIT Branch Associations inauguration group photo" loading="lazy" />
+                </button>
+              </div>
+            </article>
+
+            <!-- 2. NSS National Integration Camp -->
+            <article class="activity-card card">
+              <div class="activity-head">
+                <span class="project-badge mono">NSS · Feb 2024</span>
+                <h4>NSS National Integration Camp (NIC)</h4>
+                <p>Represented Dr. NSAM FGC, Nitte as an NSS Volunteer at the National Integration Camp held at Nitte
+                  (Deemed to be University), Mangalore (12–18 Feb 2024).</p>
+              </div>
+              <div class="activity-photos activity-photos--three">
+                <button type="button" class="activity-photo-btn" aria-label="View NSS NIC volunteer team photo"
+                  data-cert-title="NSS National Integration Camp — Volunteer Contingent"
+                  data-cert-issuer="Nitte (Deemed to be University), Mangalore" data-cert-date="12 – 18 Feb 2024"
+                  data-cert-summary="Nitte NSS volunteer contingent during the National Integration Camp (NIC)."
+                  data-cert-image="activities/nss/20240218_130821.jpg"
+                  data-cert-url="activities/nss/20240218_130821.jpg" data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/nss/20240218_130821.jpg" alt="NSS NIC volunteer team photo" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn" aria-label="View NSS NIC inauguration ceremony photo"
+                  data-cert-title="Inauguration of National Integration Camp (NIC)"
+                  data-cert-issuer="State NSS Cell &amp; Nitte DU" data-cert-date="13 Feb 2024"
+                  data-cert-summary="Inauguration of the National Integration Camp at Avishkara Hall, Nitte (Deemed to be University), Mangalore."
+                  data-cert-image="activities/nss/937A0015.JPG" data-cert-url="activities/nss/937A0015.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/nss/937A0015.JPG" alt="Inauguration of National Integration Camp"
+                    loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn" aria-label="View NSS NIC participation certificate"
+                  data-cert-title="National Service Scheme (NSS) — NIC Certificate"
+                  data-cert-issuer="Nitte (Deemed to be University) · Govt. of Karnataka"
+                  data-cert-date="12 – 18 Feb 2024"
+                  data-cert-summary="Official NSS National Integration Camp certificate awarded for participation as an NSS Volunteer from Dr. NSAM FGC, Nitte."
+                  data-cert-image="activities/nss/WhatsApp%20Image%202026-07-23%20at%208.05.52%20PM.jpeg"
+                  data-cert-url="activities/nss/WhatsApp%20Image%202026-07-23%20at%208.05.52%20PM.jpeg"
+                  data-cert-action-label="Open Full Certificate ↗">
+                  <img src="activities/nss/WhatsApp%20Image%202026-07-23%20at%208.05.52%20PM.jpeg"
+                    alt="NSS NIC Certificate" loading="lazy" />
+                </button>
+              </div>
+            </article>
+
+            <!-- 3. Semaphore 2k26 -->
+            <article class="activity-card activity-card--wide card">
+              <div class="activity-head">
+                <span class="project-badge mono">Decoration Head &amp; Treasurer · Sep 2026</span>
+                <h4>Semaphore 2k26 — NMAMIT MCA Technical Fest</h4>
+                <p>Served as <strong>Core Team Member, Treasurer, and Decoration Head</strong> for Semaphore 2K26 (17–18
+                  Sep 2026), hosted by the Department of MCA at NMAM Institute of Technology, Nitte—overseeing fest
+                  budgeting, fund allocation, expense management, venue and stage decoration, and overall event
+                  coordination.</p>
+              </div>
+              <div class="activity-photos activity-photos--gallery">
+                <button type="button" class="activity-photo-btn activity-photo-btn--contain"
+                  aria-label="View Semaphore 2k26 Decoration Head poster"
+                  data-cert-title="Semaphore 2k26 — Decoration Heads (Bhushan &amp; Abhishek)"
+                  data-cert-issuer="Department of MCA, NMAMIT" data-cert-date="Sep 2026"
+                  data-cert-summary="Served as Decoration Head and Treasurer for Semaphore 2k26, overseeing stage &amp; venue decoration and managing event finances."
+                  data-cert-image="activities/semaphore/ChatGPT%20Image%20Sep%2016%2C%202026%2C%2009_25_24%20AM.png"
+                  data-cert-url="activities/semaphore/ChatGPT%20Image%20Sep%2016%2C%202026%2C%2009_25_24%20AM.png"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/ChatGPT%20Image%20Sep%2016%2C%202026%2C%2009_25_24%20AM.png"
+                    alt="Semaphore 2k26 Decoration Head poster featuring Bhushan T Rao" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn"
+                  aria-label="View Semaphore 2k26 guest felicitation photo"
+                  data-cert-title="Semaphore 2k26 — Guest Felicitation" data-cert-issuer="Department of MCA, NMAMIT"
+                  data-cert-date="Sep 2026"
+                  data-cert-summary="Felicitating Dr. Niranjan N Chiplunkar during Semaphore 2k26 organized by the Department of MCA, NMAMIT."
+                  data-cert-image="activities/semaphore/IMG_4766.JPG" data-cert-url="activities/semaphore/IMG_4766.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG_4766.JPG" alt="Semaphore 2k26 guest felicitation" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn"
+                  aria-label="View Semaphore 2k26 stage inauguration photo"
+                  data-cert-title="Semaphore 2k26 — Inauguration Ceremony" data-cert-issuer="Department of MCA, NMAMIT"
+                  data-cert-date="Sep 2026"
+                  data-cert-summary="Opening ceremony on stage at Semaphore 2k26, Department of MCA, NMAMIT."
+                  data-cert-image="activities/semaphore/IMG_4744.JPG" data-cert-url="activities/semaphore/IMG_4744.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG_4744.JPG" alt="Semaphore 2k26 inauguration stage" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn"
+                  aria-label="View Semaphore 2k26 valedictory trophy ceremony"
+                  data-cert-title="Semaphore 2k26 — Valedictory &amp; Trophy Distribution"
+                  data-cert-issuer="Department of MCA, NMAMIT" data-cert-date="Sep 2026"
+                  data-cert-summary="Valedictory and prize distribution ceremony at Semaphore 2k26."
+                  data-cert-image="activities/semaphore/IMG_4844.JPG" data-cert-url="activities/semaphore/IMG_4844.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG_4844.JPG" alt="Semaphore 2k26 trophy ceremony" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn"
+                  aria-label="View Semaphore 2k26 organizing committee photo"
+                  data-cert-title="Semaphore 2k26 — Core Organizing Team" data-cert-issuer="Department of MCA, NMAMIT"
+                  data-cert-date="Sep 2026"
+                  data-cert-summary="MCA core organizing committee members on stage after Semaphore 2k26."
+                  data-cert-image="activities/semaphore/IMG_5302.JPG" data-cert-url="activities/semaphore/IMG_5302.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG_5302.JPG" alt="Semaphore 2k26 core team" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn" aria-label="View Semaphore 2k26 full MCA team photo"
+                  data-cert-title="Semaphore 2k26 — MCA Student Organizers" data-cert-issuer="Department of MCA, NMAMIT"
+                  data-cert-date="Sep 2026"
+                  data-cert-summary="MCA department student organizers celebrating the successful completion of Semaphore 2k26."
+                  data-cert-image="activities/semaphore/IMG_5324.JPG" data-cert-url="activities/semaphore/IMG_5324.JPG"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG_5324.JPG" alt="Semaphore 2k26 full student team" loading="lazy" />
+                </button>
+                <button type="button" class="activity-photo-btn" aria-label="View Semaphore 2k26 campus group collage"
+                  data-cert-title="Semaphore 2k26 — Campus Group Memory" data-cert-issuer="Department of MCA, NMAMIT"
+                  data-cert-date="Sep 2026"
+                  data-cert-summary="Semaphore 2k26 campus group photo with the entire MCA cohort."
+                  data-cert-image="activities/semaphore/IMG-20260919-WA0000.jpg"
+                  data-cert-url="activities/semaphore/IMG-20260919-WA0000.jpg"
+                  data-cert-action-label="Open Full Photo ↗">
+                  <img src="activities/semaphore/IMG-20260919-WA0000.jpg" alt="Semaphore 2k26 campus group photo"
+                    loading="lazy" />
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS & PUBLICATIONS ==================== -->
+    <section id="certificates" class="section" aria-labelledby="certificates-heading">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-eyebrow mono">05. Certificates &amp; Research</span>
+            <h2 id="certificates-heading" class="section-title">Verified certificates, workshops &amp; training</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter certificates by category">
+            <button type="button" class="filter-btn cert-filter-btn is-active" data-cert-filter="all" role="tab"
+              aria-selected="true">
+              All (11)
+            </button>
+            <button type="button" class="filter-btn cert-filter-btn" data-cert-filter="ai-cloud" role="tab"
+              aria-selected="false">
+              Research, AI &amp; Cloud
+            </button>
+            <button type="button" class="filter-btn cert-filter-btn" data-cert-filter="workshops" role="tab"
+              aria-selected="false">
+              Workshops &amp; Bootcamps
+            </button>
+            <button type="button" class="filter-btn cert-filter-btn" data-cert-filter="internship" role="tab"
+              aria-selected="false">
+              Internship &amp; NSS
+            </button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certs-grid">
+          <!-- 0. IEEE ICSIT 2026 Research Paper Author Certificate -->
+          <article class="cert-card card reveal" data-cert-category="ai-cloud">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview IEEE ICSIT 2026 Author Certificate"
+              data-cert-title="IEEE ICSIT 2026 — Author &amp; Presenter Certificate"
+              data-cert-issuer="Symbiosis Institute of Technology, Nagpur · IEEE Maharashtra Section"
+              data-cert-date="26 – 27 Sep 2026 · Record No: 70359 · Paper ID: 3295"
+              data-cert-summary="Certificate of Recognition for presenting and co-authoring 'Weed Species Classification Using Convolutional Neural Networks: A Comprehensive Approach' at the 2nd International Conference on Sustainability, Innovation &amp; Technology (ICSIT 2026)."
+              data-cert-skills="Convolutional Neural Networks (CNN), Deep Learning, Computer Vision, IEEE Research Presentation"
+              data-cert-image="activities/research%20paper/research%20paper.png"
+              data-cert-url="activities/research%20paper/research%20paper.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="activities/research%20paper/research%20paper.png"
+                alt="IEEE ICSIT 2026 Research Paper Author Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">IEEE · Symbiosis Nagpur</span>
+              <span class="cert-date mono">Sep 2026</span>
+            </div>
+            <h3>IEEE ICSIT 2026 Research Paper Certificate</h3>
+            <p class="cert-id mono">Weed Species Classification Using CNNs · Paper ID: 3295</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="IEEE ICSIT 2026 — Author &amp; Presenter Certificate"
+                data-cert-issuer="Symbiosis Institute of Technology, Nagpur · IEEE Maharashtra Section"
+                data-cert-date="26 – 27 Sep 2026 · Record No: 70359 · Paper ID: 3295"
+                data-cert-summary="Certificate of Recognition for presenting and co-authoring 'Weed Species Classification Using Convolutional Neural Networks: A Comprehensive Approach' at the 2nd International Conference on Sustainability, Innovation &amp; Technology (ICSIT 2026)."
+                data-cert-skills="Convolutional Neural Networks (CNN), Deep Learning, Computer Vision, IEEE Research Presentation"
+                data-cert-image="activities/research%20paper/research%20paper.png"
+                data-cert-url="activities/research%20paper/research%20paper.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 1. Saara IT Solutions Internship -->
+          <article class="cert-card card reveal" data-cert-category="internship">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview Saara IT Solutions Internship Certificate"
+              data-cert-title="Certificate of Internship — Lodge Hub Application (ASP.NET MVC)"
+              data-cert-issuer="Saara IT Solutions Pvt. Ltd., Karkala"
+              data-cert-date="01 Jun 2024 – 08 Jul 2024 · Ref: OL/019/2024-25"
+              data-cert-summary="Successfully completed a 5-week project internship developing the 'Lodge Hub Application' using ASP.NET MVC."
+              data-cert-skills="ASP.NET MVC, Web Application Modules, SDLC, Database Integration, Testing &amp; Documentation"
+              data-cert-image="certificates/certificate%20internship.png"
+              data-cert-url="certificates/certificate%20internship.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/certificate%20internship.png"
+                alt="Saara IT Solutions Internship Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">Saara IT Solutions</span>
+              <span class="cert-date mono">Jul 2024</span>
+            </div>
+            <h3>Certificate of Internship (ASP.NET MVC)</h3>
+            <p class="cert-id mono">5-Week Project: Lodge Hub Application · Ref: OL/019/2024-25</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="Certificate of Internship — Lodge Hub Application (ASP.NET MVC)"
+                data-cert-issuer="Saara IT Solutions Pvt. Ltd., Karkala"
+                data-cert-date="01 Jun 2024 – 08 Jul 2024 · Ref: OL/019/2024-25"
+                data-cert-summary="Successfully completed a 5-week project internship developing the 'Lodge Hub Application' using ASP.NET MVC."
+                data-cert-skills="ASP.NET MVC, Web Application Modules, SDLC, Database Integration, Testing &amp; Documentation"
+                data-cert-image="certificates/certificate%20internship.png"
+                data-cert-url="certificates/certificate%20internship.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Cloud Computing Workshop -->
+          <article class="cert-card card reveal" data-cert-category="workshops">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview Cloud Computing Workshop Certificate"
+              data-cert-title="Two-Day Workshop on Cloud Computing"
+              data-cert-issuer="NMAMIT (Dept. of MCA) &amp; Wipfli, Bangalore" data-cert-date="6 – 7 Oct 2026"
+              data-cert-summary="Participated in a two-day workshop on Cloud Computing organized by the Department of MCA, NMAMIT in association with Wipfli, Bangalore."
+              data-cert-skills="Cloud Computing, Cloud Infrastructure, Enterprise Cloud Concepts"
+              data-cert-image="certificates/cloud.png" data-cert-url="certificates/cloud.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/cloud.png" alt="NMAMIT Cloud Computing Workshop Certificate"
+                loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">NMAMIT &amp; Wipfli</span>
+              <span class="cert-date mono">Oct 2026</span>
+            </div>
+            <h3>Cloud Computing Workshop</h3>
+            <p class="cert-id mono">Two-Day MCA Dept. Workshop in association with Wipfli</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn" data-cert-title="Two-Day Workshop on Cloud Computing"
+                data-cert-issuer="NMAMIT (Dept. of MCA) &amp; Wipfli, Bangalore" data-cert-date="6 – 7 Oct 2026"
+                data-cert-summary="Participated in a two-day workshop on Cloud Computing organized by the Department of MCA, NMAMIT in association with Wipfli, Bangalore."
+                data-cert-skills="Cloud Computing, Cloud Infrastructure, Enterprise Cloud Concepts"
+                data-cert-image="certificates/cloud.png" data-cert-url="certificates/cloud.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. MCA Career Accelerator -->
+          <article class="cert-card card reveal" data-cert-category="workshops">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview MCA Career Accelerator Certificate"
+              data-cert-title="MCA Career Accelerator: 4-Day Intensive Placement &amp; Interview Readiness"
+              data-cert-issuer="NMAMIT (Dept. of MCA) &amp; WENAMITAA" data-cert-date="31 Aug – 4 Sep 2026"
+              data-cert-summary="Completed the 4-day intensive placement and interview readiness workshop organized by Dept. of MCA, NMAMIT in association with WENAMITAA."
+              data-cert-skills="Technical Interview Readiness, Placement Preparation, Career Acceleration"
+              data-cert-image="certificates/mcacarrer.png" data-cert-url="certificates/mcacarrer.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/mcacarrer.png" alt="MCA Career Accelerator Certificate"
+                loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">NMAMIT &amp; WENAMITAA</span>
+              <span class="cert-date mono">Sep 2026</span>
+            </div>
+            <h3>MCA Career Accelerator Programme</h3>
+            <p class="cert-id mono">4-Day Intensive Placement &amp; Interview Readiness</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="MCA Career Accelerator: 4-Day Intensive Placement &amp; Interview Readiness"
+                data-cert-issuer="NMAMIT (Dept. of MCA) &amp; WENAMITAA" data-cert-date="31 Aug – 4 Sep 2026"
+                data-cert-summary="Completed the 4-day intensive placement and interview readiness workshop organized by Dept. of MCA, NMAMIT in association with WENAMITAA."
+                data-cert-skills="Technical Interview Readiness, Placement Preparation, Career Acceleration"
+                data-cert-image="certificates/mcacarrer.png" data-cert-url="certificates/mcacarrer.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Data Analysis & Data Lakes -->
+          <article class="cert-card card reveal" data-cert-category="workshops">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview Data Analysis and Data Lakes Certificate"
+              data-cert-title="Workshop on Data Analysis, Data Lakes &amp; History of Data"
+              data-cert-issuer="NMAMIT (Dept. of MCA) &amp; Thought Grains Foundation" data-cert-date="30 Mar 2026"
+              data-cert-summary="Participated in the one-day workshop on Data Analysis, Data Lakes and History of Data organized by NMAMIT in association with Thought Grains Solutions &amp; Foundation, Udupi."
+              data-cert-skills="Data Analysis, Data Lakes, Data Architecture"
+              data-cert-image="certificates/dataanalysis.png" data-cert-url="certificates/dataanalysis.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/dataanalysis.png"
+                alt="Data Analysis and Data Lakes Workshop Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">NMAMIT &amp; Thought Grains</span>
+              <span class="cert-date mono">Mar 2026</span>
+            </div>
+            <h3>Data Analysis, Data Lakes &amp; History of Data</h3>
+            <p class="cert-id mono">One-Day MCA Dept. Workshop · Udupi / Nitte</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="Workshop on Data Analysis, Data Lakes &amp; History of Data"
+                data-cert-issuer="NMAMIT (Dept. of MCA) &amp; Thought Grains Foundation" data-cert-date="30 Mar 2026"
+                data-cert-summary="Participated in the one-day workshop on Data Analysis, Data Lakes and History of Data organized by NMAMIT in association with Thought Grains Solutions &amp; Foundation, Udupi."
+                data-cert-skills="Data Analysis, Data Lakes, Data Architecture"
+                data-cert-image="certificates/dataanalysis.png" data-cert-url="certificates/dataanalysis.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Mahindra Pride Classroom -->
+          <article class="cert-card card reveal" data-cert-category="workshops">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview Mahindra Pride Employability Certificate"
+              data-cert-title="Employability Skill Training Programme"
+              data-cert-issuer="Mahindra Pride Classroom · Naandi Foundation" data-cert-date="28 Mar 2026 (2025–2026)"
+              data-cert-summary="Certificate of completion for the Employability Skill Training Programme conducted by Mahindra Pride Classroom, Naandi Foundation at NMAMIT, Nitte."
+              data-cert-skills="Communication, Workplace Readiness, Cross-Functional Teamwork"
+              data-cert-image="certificates/WhatsApp%20Image%202026-07-23%20at%208.05.53%20PM.jpeg"
+              data-cert-url="certificates/WhatsApp%20Image%202026-07-23%20at%208.05.53%20PM.jpeg"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/WhatsApp%20Image%202026-07-23%20at%208.05.53%20PM.jpeg"
+                alt="Mahindra Pride Employability Skill Training Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">Naandi Foundation</span>
+              <span class="cert-date mono">Mar 2026</span>
+            </div>
+            <h3>Employability Skill Training Programme</h3>
+            <p class="cert-id mono">Mahindra Pride Classroom · Kaabil · NMAMIT MCA</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn" data-cert-title="Employability Skill Training Programme"
+                data-cert-issuer="Mahindra Pride Classroom · Naandi Foundation" data-cert-date="28 Mar 2026 (2025–2026)"
+                data-cert-summary="Certificate of completion for the Employability Skill Training Programme conducted by Mahindra Pride Classroom, Naandi Foundation at NMAMIT, Nitte."
+                data-cert-skills="Communication, Workplace Readiness, Cross-Functional Teamwork"
+                data-cert-image="certificates/WhatsApp%20Image%202026-07-23%20at%208.05.53%20PM.jpeg"
+                data-cert-url="certificates/WhatsApp%20Image%202026-07-23%20at%208.05.53%20PM.jpeg"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Microsoft Applied AI -->
+          <article class="cert-card card reveal" data-cert-category="ai-cloud">
+            <button type="button" class="cert-thumb-btn"
+              aria-label="Preview Microsoft Applied AI Learning Challenge Certificate"
+              data-cert-title="AINNOVATION 2025: Applied AI Learning Challenge" data-cert-issuer="Microsoft"
+              data-cert-date="25 Aug 2025"
+              data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Applied AI Learning Challenge."
+              data-cert-skills="Applied AI, Intelligent Applications, Azure AI Workflows"
+              data-cert-image="certificates/applied%20ai%20learning.png"
+              data-cert-url="certificates/applied%20ai%20learning.png" data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/applied%20ai%20learning.png"
+                alt="Microsoft Applied AI Learning Challenge Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">Microsoft</span>
+              <span class="cert-date mono">Aug 2025</span>
+            </div>
+            <h3>Applied AI Learning Challenge</h3>
+            <p class="cert-id mono">AINNOVATION 2025 · Microsoft</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn" data-cert-title="AINNOVATION 2025: Applied AI Learning Challenge"
+                data-cert-issuer="Microsoft" data-cert-date="25 Aug 2025"
+                data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Applied AI Learning Challenge."
+                data-cert-skills="Applied AI, Intelligent Applications, Azure AI Workflows"
+                data-cert-image="certificates/applied%20ai%20learning.png"
+                data-cert-url="certificates/applied%20ai%20learning.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. Microsoft AI Learning Challenge -->
+          <article class="cert-card card reveal" data-cert-category="ai-cloud">
+            <button type="button" class="cert-thumb-btn"
+              aria-label="Preview Microsoft AI Learning Challenge Certificate"
+              data-cert-title="AINNOVATION 2025: Microsoft AI Learning Challenge" data-cert-issuer="Microsoft"
+              data-cert-date="23 Aug 2025"
+              data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Microsoft AI Learning Challenge."
+              data-cert-skills="Artificial Intelligence Fundamentals, Responsible AI, Generative AI Concepts"
+              data-cert-image="certificates/ai%20learning%20challenge.png"
+              data-cert-url="certificates/ai%20learning%20challenge.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/ai%20learning%20challenge.png"
+                alt="Microsoft AI Learning Challenge Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">Microsoft</span>
+              <span class="cert-date mono">Aug 2025</span>
+            </div>
+            <h3>Microsoft AI Learning Challenge</h3>
+            <p class="cert-id mono">AINNOVATION 2025 · Microsoft</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn" data-cert-title="AINNOVATION 2025: Microsoft AI Learning Challenge"
+                data-cert-issuer="Microsoft" data-cert-date="23 Aug 2025"
+                data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Microsoft AI Learning Challenge."
+                data-cert-skills="Artificial Intelligence Fundamentals, Responsible AI, Generative AI Concepts"
+                data-cert-image="certificates/ai%20learning%20challenge.png"
+                data-cert-url="certificates/ai%20learning%20challenge.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. Microsoft Azure Learning Challenge -->
+          <article class="cert-card card reveal" data-cert-category="ai-cloud">
+            <button type="button" class="cert-thumb-btn"
+              aria-label="Preview Microsoft Azure Learning Challenge Certificate"
+              data-cert-title="AINNOVATION 2025: Microsoft Azure Learning Challenge" data-cert-issuer="Microsoft"
+              data-cert-date="22 Aug 2025"
+              data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Microsoft Azure Learning Challenge."
+              data-cert-skills="Microsoft Azure, Cloud Services, Azure AI Foundations"
+              data-cert-image="certificates/azure%20learning.png" data-cert-url="certificates/azure%20learning.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/azure%20learning.png"
+                alt="Microsoft Azure Learning Challenge Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">Microsoft</span>
+              <span class="cert-date mono">Aug 2025</span>
+            </div>
+            <h3>Microsoft Azure Learning Challenge</h3>
+            <p class="cert-id mono">AINNOVATION 2025 · Microsoft</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="AINNOVATION 2025: Microsoft Azure Learning Challenge" data-cert-issuer="Microsoft"
+                data-cert-date="22 Aug 2025"
+                data-cert-summary="Successfully completed Microsoft's AINNOVATION 2025 Microsoft Azure Learning Challenge."
+                data-cert-skills="Microsoft Azure, Cloud Services, Azure AI Foundations"
+                data-cert-image="certificates/azure%20learning.png" data-cert-url="certificates/azure%20learning.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 9. DLithe Coding Bootcamp -->
+          <article class="cert-card card reveal" data-cert-category="workshops">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview DLithe Coding Bootcamp Certificate"
+              data-cert-title="Coding Bootcamp on Critical Thinking &amp; Problem Solving Using C Programming"
+              data-cert-issuer="DLithe Consultancy Services &amp; Dr. NSAM FGC, Nitte" data-cert-date="25 – 30 Jan 2025"
+              data-cert-summary="Hands-on coding bootcamp in C programming and Data Structures &amp; Algorithms fostering logical reasoning and algorithmic thinking."
+              data-cert-skills="C Programming, Data Structures &amp; Algorithms, Algorithmic Problem Solving"
+              data-cert-image="certificates/95648eb4-5d42-4e13-a9d4-3abc70e7ff2a.jfif"
+              data-cert-url="certificates/95648eb4-5d42-4e13-a9d4-3abc70e7ff2a.jfif"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/95648eb4-5d42-4e13-a9d4-3abc70e7ff2a.jfif"
+                alt="DLithe Coding Bootcamp Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">DLithe · Dr. NSAM FGC</span>
+              <span class="cert-date mono">Jan 2025</span>
+            </div>
+            <h3>DLithe C &amp; DSA Coding Bootcamp</h3>
+            <p class="cert-id mono">Critical Thinking &amp; Problem Solving · Reg: NNS22BC012</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="Coding Bootcamp on Critical Thinking &amp; Problem Solving Using C Programming"
+                data-cert-issuer="DLithe Consultancy Services &amp; Dr. NSAM FGC, Nitte"
+                data-cert-date="25 – 30 Jan 2025"
+                data-cert-summary="Hands-on coding bootcamp in C programming and Data Structures &amp; Algorithms fostering logical reasoning and algorithmic thinking."
+                data-cert-skills="C Programming, Data Structures &amp; Algorithms, Algorithmic Problem Solving"
+                data-cert-image="certificates/95648eb4-5d42-4e13-a9d4-3abc70e7ff2a.jfif"
+                data-cert-url="certificates/95648eb4-5d42-4e13-a9d4-3abc70e7ff2a.jfif"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+
+          <!-- 10. NSS National Integration Camp -->
+          <article class="cert-card card reveal" data-cert-category="internship">
+            <button type="button" class="cert-thumb-btn" aria-label="Preview NSS National Integration Camp Certificate"
+              data-cert-title="National Service Scheme (NSS) — National Integration Camp (NIC)"
+              data-cert-issuer="Nitte (Deemed to be University) · Govt. of Karnataka" data-cert-date="12 – 18 Feb 2024"
+              data-cert-summary="Participated as an NSS Volunteer from Dr. NSAM FGC, Nitte in the National Integration Camp held at Nitte (Deemed to be University), Deralakatte, Mangalore."
+              data-cert-skills="Leadership, Community Service, National Integration Camp (NSS)"
+              data-cert-image="certificates/b9071ed0-b698-437d-ab35-d3fa919a01c8.png"
+              data-cert-url="certificates/b9071ed0-b698-437d-ab35-d3fa919a01c8.png"
+              data-cert-action-label="Open Full Certificate ↗">
+              <img class="cert-thumb" src="certificates/b9071ed0-b698-437d-ab35-d3fa919a01c8.png"
+                alt="NSS National Integration Camp Certificate" loading="lazy" />
+            </button>
+            <div class="cert-top">
+              <span class="cert-issuer mono">NSS · Nitte University</span>
+              <span class="cert-date mono">Feb 2024</span>
+            </div>
+            <h3>NSS National Integration Camp (NIC)</h3>
+            <p class="cert-id mono">State NSS Cell · Govt. of Karnataka &amp; Nitte DU</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn"
+                data-cert-title="National Service Scheme (NSS) — National Integration Camp (NIC)"
+                data-cert-issuer="Nitte (Deemed to be University) · Govt. of Karnataka"
+                data-cert-date="12 – 18 Feb 2024"
+                data-cert-summary="Participated as an NSS Volunteer from Dr. NSAM FGC, Nitte in the National Integration Camp held at Nitte (Deemed to be University), Deralakatte, Mangalore."
+                data-cert-skills="Leadership, Community Service, National Integration Camp (NSS)"
+                data-cert-image="certificates/b9071ed0-b698-437d-ab35-d3fa919a01c8.png"
+                data-cert-url="certificates/b9071ed0-b698-437d-ab35-d3fa919a01c8.png"
+                data-cert-action-label="Open Full Certificate ↗">
+                View certificate →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME BANNER ==================== -->
+    <section class="section resume-cta-section" aria-label="Resume download">
+      <div class="container">
+        <div class="resume-banner card reveal">
+          <div>
+            <span class="section-eyebrow mono">Curriculum Vitae</span>
+            <h2 class="resume-banner-title">Want a copy of my resume?</h2>
+            <p class="resume-banner-desc">
+              Download the uploaded PDF resume directly or preview it in your browser.
+            </p>
+          </div>
+          <div class="resume-banner-actions">
+            <a href="resume/bhushan_trao.pdf" download="Bhushan_T_Rao_Resume.pdf" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download PDF Resume
+            </a>
+            <a href="resume/bhushan_trao.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              Preview PDF ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow mono">06. Contact</span>
+          <h2 id="contact-heading" class="section-title">Let's build something together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Get in touch</h3>
+            <p>
+              I'm an MCA student at NMAM Institute of Technology open to Full-Stack Developer,
+              Software Engineering, and Python/Web roles. Feel free to reach out by email, phone, or LinkedIn.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="mono muted">Email</span>
+                <div class="contact-copy-row">
+                  <a href="mailto:traobhushan@gmail.com">traobhushan@gmail.com</a>
+                  <button type="button" class="copy-btn mono" id="copy-email-contact"
+                    data-email="traobhushan@gmail.com">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="mono muted">Phone</span>
+                <a href="tel:+918746092823">+91 8746092823</a>
+              </div>
+
+              <div class="contact-method">
+                <span class="mono muted">Socials</span>
+                <div class="contact-socials">
+                  <a href="https://github.com/Bhushantrao" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <a href="https://www.linkedin.com/in/traobhushan/" target="_blank" rel="noopener noreferrer">LinkedIn
+                    ↗</a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="mono muted">Languages</span>
+                <span>English, Kannada, Hindi</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Jane Doe" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="jane@company.com" required
+                  autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="Software Engineer Opportunity" required />
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hi Bhushan, I'd love to connect about..."
+                required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                Send Message
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono">
+        <span class="accent">Bhushan T Rao</span> · NMAMIT MCA · <span id="current-year">2026</span>
+      </p>
+      <a href="#top" class="back-to-top mono">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Shared Detail Modal (Projects & Certificates) -->
+  <div class="modal-backdrop" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog card" id="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <span class="modal-eyebrow mono" id="modal-eyebrow"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <div class="modal-media" id="modal-media" hidden>
+        <img id="modal-image" alt="" hidden />
+        <iframe id="modal-pdf" title="Certificate PDF preview" hidden></iframe>
+      </div>
+      <p class="modal-summary" id="modal-summary"></p>
+      <ul class="modal-list" id="modal-list"></ul>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>
