@@ -295,16 +295,43 @@
     event.preventDefault();
     if (!formStatus) return;
 
-    const name = $("#name")?.value.trim() || "";
-    const email = $("#email")?.value.trim() || "";
-    const subject = $("#subject")?.value.trim() || "";
-    const message = $("#message")?.value.trim() || "";
+    const nameInput = $("#name");
+    const emailInput = $("#email");
+    const subjectInput = $("#subject");
+    const messageInput = $("#message");
+
+    const name = nameInput?.value.trim() || "";
+    const email = emailInput?.value.trim() || "";
+    const subject = subjectInput?.value.trim() || "";
+    const message = messageInput?.value.trim() || "";
 
     const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-    if (!name || !emailValid || !subject || message.length < 10) {
+    if (!name) {
       formStatus.classList.add("is-error");
-      formStatus.textContent = "Please enter your name, a valid email, a subject, and a message (10+ characters).";
+      formStatus.textContent = "Please enter your name.";
+      nameInput?.focus();
+      return;
+    }
+
+    if (!emailValid) {
+      formStatus.classList.add("is-error");
+      formStatus.textContent = "Please enter a valid email address.";
+      emailInput?.focus();
+      return;
+    }
+
+    if (!subject) {
+      formStatus.classList.add("is-error");
+      formStatus.textContent = "Please enter a subject.";
+      subjectInput?.focus();
+      return;
+    }
+
+    if (!message) {
+      formStatus.classList.add("is-error");
+      formStatus.textContent = "Please enter a message.";
+      messageInput?.focus();
       return;
     }
 
